@@ -92,6 +92,10 @@ build.sh                 сборка + упаковка
 CHANGELOG.md             история версий
 ```
 
+## Поддержать проект
+
+Проект бесплатный и открытый. Если хочется поддержать разработку — донат можно отправить на Boosty: **[boosty.to/BreakTimer](https://boosty.to/BreakTimer)** (или нажмите кнопку «Поддержать проект» на странице Boosty).
+
 ## Лицензия
 
 [MIT](LICENSE) © 2026 BreakTimer contributors.

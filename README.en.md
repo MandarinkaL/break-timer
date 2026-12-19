@@ -28,6 +28,10 @@ Requires macOS 13+ and Xcode Command Line Tools.
 ./build.sh   # builds universal dist/Таймер.app and dist/Таймер.app.zip
 ```
 
+## Support
+
+The project is free and open source. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/BreakTimer)**.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
