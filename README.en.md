@@ -30,7 +30,7 @@ Requires macOS 13+ and Xcode Command Line Tools.
 
 ## Support
 
-The project is free and open source. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/BreakTimer)**.
+The project is free and open source. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)**.
 
 ## License
 
