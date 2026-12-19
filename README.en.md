@@ -17,7 +17,7 @@ icon, no external dependencies — a single Swift file with AppKit.
 
 ## Install
 
-Download `Таймер.app.zip` from **Releases**, unpack and move `Таймер.app` to Applications.
+Download `dist/Таймер.app.zip` from this repository, unpack and move `Таймер.app` to Applications.
 Unsigned/not notarized local builds may need **Right click → Open** on first launch.
 
 ## Build
