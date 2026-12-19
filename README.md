@@ -79,16 +79,23 @@ lipo -create /tmp/t-arm64 /tmp/t-x86 -output BreakTimer
    `xcrun notarytool submit Таймер.zip --keychain-profile <профиль> --wait`,
    затем `xcrun stapler staple Таймер.app`.
 
+## Версия для iPhone / iPad
+
+В `ios/` лежит нативная SwiftUI-версия «Таймера» (iOS 17+): таймер перерыва,
+секундомер, звонок, локальные уведомления, часы и дата. Сборка — через Xcode
+(см. [`ios/README.md`](ios/README.md)).
+
 ## Структура
 
 ```
-main.swift               исходник (Swift/AppKit, без зависимостей)
+main.swift               исходник macOS-версии (Swift/AppKit, без зависимостей)
 Info.plist               метаданные бандла
 resources/bell.wav       звук колокола (синтез)
 resources/AppIcon.icns   иконка приложения
 tools/make_bell.py       генератор bell.wav
 tools/make_icon.py       генератор иконки
 build.sh                 сборка + упаковка
+ios/                     iPhone/iPad-версия (SwiftUI, Xcode)
 CHANGELOG.md             история версий
 ```
 
