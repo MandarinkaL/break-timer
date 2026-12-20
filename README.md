@@ -1,12 +1,15 @@
 # Таймер (BreakTimer)
 
-Компактный плавающий таймер и секундомер для macOS — всегда поверх окон, в том числе
-в полноэкранном режиме. Плюс часы и дата в строке меню.
+Бесплатный **таймер перерыва, секундомер и часы** для macOS, iPhone/iPad и Android.
+На macOS — компактное плавающее окно поверх всех окон (включая полноэкранный режим)
+и часы с датой; на iPhone/iPad и Android — приложение с фоновыми уведомлениями.
 
 ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-blue) ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-lightgrey) ![Android 8+](https://img.shields.io/badge/Android-8%2B-green) ![License: MIT](https://img.shields.io/badge/License-MIT-green) [![Boosty](https://img.shields.io/badge/Boosty-поддержать-orange)](https://boosty.to/breaktimer)
 
 **English:** A tiny floating break timer, stopwatch and clock for macOS (menu bar app,
 always on top). Built with Swift/AppKit, no external dependencies. See [README.en.md](README.en.md).
+
+**Инструкция:** [ИНСТРУКЦИЯ.md](ИНСТРУКЦИЯ.md) · [PDF-версия (3 стр.)](docs/instruction-ru.pdf)
 
 ## Возможности
 
@@ -79,6 +82,12 @@ lipo -create /tmp/t-arm64 /tmp/t-x86 -output BreakTimer
    `xcrun notarytool submit Таймер.zip --keychain-profile <профиль> --wait`,
    затем `xcrun stapler staple Таймер.app`.
 
+## Инструкция
+
+Подробное руководство по всем версиям (таймер перерыва, секундомер, часы и дата,
+меню macOS, звук и уведомления, решение проблем):
+[**ИНСТРУКЦИЯ.md**](ИНСТРУКЦИЯ.md) и [**PDF** `docs/instruction-ru.pdf`](docs/instruction-ru.pdf).
+
 ## Версия для iPhone / iPad
 
 В `ios/` лежит нативная SwiftUI-версия «Таймера» (iOS 17+): таймер перерыва,
@@ -110,6 +119,8 @@ tools/make_icon.py       генератор иконки
 build.sh                 сборка + упаковка
 ios/                     iPhone/iPad-версия (SwiftUI, Xcode)
 android/                 Android-версия (Java, APK без Gradle)
+ИНСТРУКЦИЯ.md            инструкция по всем версиям
+docs/instruction-ru.pdf  инструкция в PDF (3 стр.)
 CHANGELOG.md             история версий
 ```
 

@@ -90,6 +90,8 @@ ios/
   dist/Timer-iOS-1.0-unsigned.ipa  неподписанная сборка (iOS 17+, arm64)
 ```
 
+Инструкция: [`../ИНСТРУКЦИЯ.md`](../ИНСТРУКЦИЯ.md) · [`../docs/instruction-ru.pdf`](../docs/instruction-ru.pdf)
+
 ## Что следующим шагом
 
 - Подписать сборку своим Apple ID (Xcode → Signing & Capabilities → Team) и установить на iPhone.

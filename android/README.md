@@ -73,3 +73,5 @@ android/
   build-apk.sh                 сборка APK без Android Studio/Gradle
   dist/Timer-android-20.0.apk  готовая сборка
 ```
+
+Инструкция: [`../ИНСТРУКЦИЯ.md`](../ИНСТРУКЦИЯ.md) · [`../docs/instruction-ru.pdf`](../docs/instruction-ru.pdf)

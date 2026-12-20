@@ -68,9 +68,11 @@ struct ContentView: View {
     private var header: some View {
         HStack(alignment: .top) {
             VStack(alignment: .leading, spacing: 3) {
-                Text("ТАЙМЕР")
-                    .font(.system(size: 13, weight: .bold))
-                    .tracking(2.6)
+                Text("ТАЙМЕР · СЕКУНДОМЕР · ЧАСЫ")
+                    .font(.system(size: 11, weight: .bold))
+                    .tracking(1.2)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
                     .foregroundStyle(Color.timerTeal)
                 TimelineView(.periodic(from: .now, by: 1)) { context in
                     Text(Self.dateLine(context.date))

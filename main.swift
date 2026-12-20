@@ -931,7 +931,7 @@ final class BreakAppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate 
         collapseItem.target = self
         menu.addItem(collapseItem)
 
-        clockItem = NSMenuItem(title: "Часы под таймером", action: #selector(toggleClock), keyEquivalent: "")
+        clockItem = NSMenuItem(title: "Часы и дата под таймером", action: #selector(toggleClock), keyEquivalent: "")
         clockItem.target = self
         clockItem.state = showClock ? .on : .off
         menu.addItem(clockItem)

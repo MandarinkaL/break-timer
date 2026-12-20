@@ -38,6 +38,8 @@ Requires macOS 13+ and Xcode Command Line Tools.
 
 Both are free and open source.
 
+**Manual (Russian):** [ИНСТРУКЦИЯ.md](ИНСТРУКЦИЯ.md) · [PDF](docs/instruction-ru.pdf)
+
 ## Support
 
 The project is free and open source on all platforms. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)**. The Boosty link is kept outside the apps (README/description only). Publisher and build: **Elena Lenskaya**.

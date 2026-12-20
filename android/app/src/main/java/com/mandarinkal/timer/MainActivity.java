@@ -191,8 +191,10 @@ public class MainActivity extends Activity {
         LinearLayout headerLeft = new LinearLayout(this);
         headerLeft.setOrientation(LinearLayout.VERTICAL);
 
-        TextView title = makeText("ТАЙМЕР", 13, COL_TEAL, Typeface.BOLD);
-        title.setLetterSpacing(0.2f);
+        TextView title = makeText("ТАЙМЕР · СЕКУНДОМЕР · ЧАСЫ", 11, COL_TEAL, Typeface.BOLD);
+        title.setLetterSpacing(0.12f);
+        title.setSingleLine(true);
+        title.setEllipsize(android.text.TextUtils.TruncateAt.END);
         headerLeft.addView(title);
 
         dateText = makeText("", 13, alpha(Color.WHITE, 160), Typeface.NORMAL);
