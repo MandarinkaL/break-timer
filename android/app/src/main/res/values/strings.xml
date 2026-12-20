@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Таймер</string>
+    <string name="app_description">Таймер перерыва, секундомер и часы для Android. Издатель и сборка: Елена Ленская.</string>
+    <string name="publisher">Елена Ленская</string>
 </resources>
