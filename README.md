@@ -85,6 +85,15 @@ lipo -create /tmp/t-arm64 /tmp/t-x86 -output BreakTimer
 секундомер, звонок, локальные уведомления, часы и дата. Сборка — через Xcode
 (см. [`ios/README.md`](ios/README.md)).
 
+## Версия для Android
+
+В `android/` лежит нативная версия для Android (Java, без внешних зависимостей):
+таймер перерыва с пресетами 1/2/5/30/60 минут, секундомер, колокол, уведомление
+при окончании в фоне, тёмный интерфейс. Готовая сборка —
+[`android/dist/Timer-android-20.0.apk`](android/dist/Timer-android-20.0.apk)
+(подписана отладочным ключом). Подробности и инструкция по установке —
+[`android/README.md`](android/README.md).
+
 ## Структура
 
 ```
@@ -96,6 +105,7 @@ tools/make_bell.py       генератор bell.wav
 tools/make_icon.py       генератор иконки
 build.sh                 сборка + упаковка
 ios/                     iPhone/iPad-версия (SwiftUI, Xcode)
+android/                 Android-версия (Java, APK без Gradle)
 CHANGELOG.md             история версий
 ```
 
