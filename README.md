@@ -3,7 +3,7 @@
 Компактный плавающий таймер и секундомер для macOS — всегда поверх окон, в том числе
 в полноэкранном режиме. Плюс часы и дата в строке меню.
 
-![macOS 13+](https://img.shields.io/badge/macOS-13%2B-blue) ![Swift](https://img.shields.io/badge/Swift-5-orange) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![macOS 13+](https://img.shields.io/badge/macOS-13%2B-blue) ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-lightgrey) ![Android 8+](https://img.shields.io/badge/Android-8%2B-green) ![License: MIT](https://img.shields.io/badge/License-MIT-green) [![Boosty](https://img.shields.io/badge/Boosty-поддержать-orange)](https://boosty.to/breaktimer)
 
 **English:** A tiny floating break timer, stopwatch and clock for macOS (menu bar app,
 always on top). Built with Swift/AppKit, no external dependencies. See [README.en.md](README.en.md).
@@ -85,6 +85,10 @@ lipo -create /tmp/t-arm64 /tmp/t-x86 -output BreakTimer
 секундомер, звонок, локальные уведомления, часы и дата. Сборка — через Xcode
 (см. [`ios/README.md`](ios/README.md)).
 
+Готовая сборка — [`ios/dist/Timer-iOS-1.0-unsigned.ipa`](ios/dist/Timer-iOS-1.0-unsigned.ipa)
+(неподписанная: для установки на iPhone нужна подпись своим Apple ID через Xcode,
+AltStore или Sideloadly; для публикации в App Store нужен Apple Developer Program).
+
 ## Версия для Android
 
 В `android/` лежит нативная версия для Android (Java, без внешних зависимостей):
@@ -111,7 +115,7 @@ CHANGELOG.md             история версий
 
 ## Поддержать проект
 
-Проект бесплатный и открытый. Если хочется поддержать разработку — донат можно отправить на Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)** (или нажмите кнопку «Поддержать проект» на странице Boosty).
+Проект бесплатный и открытый — все версии (macOS, iPhone/iPad, Android). Если хочется поддержать разработку — донат можно отправить на Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)** (или нажмите кнопку «Поддержать проект» на странице Boosty). Ссылка на Boosty находится только в README и описании, внутри приложений её нет.
 
 ## Лицензия
 

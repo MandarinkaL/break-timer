@@ -28,9 +28,19 @@ Requires macOS 13+ and Xcode Command Line Tools.
 ./build.sh   # builds universal dist/Таймер.app and dist/Таймер.app.zip
 ```
 
+## Other platforms
+
+- **iPhone / iPad (iOS 17+):** SwiftUI app in [`ios/`](ios/README.md). Prebuilt unsigned IPA:
+  [`ios/dist/Timer-iOS-1.0-unsigned.ipa`](ios/dist/Timer-iOS-1.0-unsigned.ipa) — needs signing with
+  your Apple ID via Xcode, AltStore or Sideloadly; App Store distribution requires the Apple Developer Program.
+- **Android 8+:** Java app in [`android/`](android/README.md). Prebuilt APK (signed with debug key):
+  [`android/dist/Timer-android-20.0.apk`](android/dist/Timer-android-20.0.apk).
+
+Both are free and open source.
+
 ## Support
 
-The project is free and open source. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)**.
+The project is free and open source on all platforms. If you'd like to support development, you can donate via Boosty: **[boosty.to/BreakTimer](https://boosty.to/breaktimer)**. The Boosty link is kept outside the apps (README/description only).
 
 ## License
 

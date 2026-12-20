@@ -46,6 +46,27 @@ xcodebuild -project ios/TimerIOS.xcodeproj -scheme TimerIOS \
 или **Apple Developer Program ($99/год)** — тогда доступны TestFlight и App Store,
 а также нотаризация macOS-версии.
 
+## Установка готовой сборки (IPA)
+
+В репозитории лежит неподписанная сборка `dist/Timer-iOS-1.0-unsigned.ipa`
+(iOS 17+, arm64, версия 1.0). Она не устанавливается «как есть»: iPhone принимает
+только подписанные приложения. Варианты:
+
+- **Xcode** (как выше) — открыть `ios/TimerIOS.xcodeproj`, выбрать свой Apple ID
+  в Signing & Capabilities и нажать Run (Personal Team, подпись действует 7 дней).
+- **AltStore / Sideloadly** — установить IPA на Mac/ПК и подписать его своим
+  Apple ID (тоже 7 дней, потом переподписать).
+- **Apple Developer Program ($99/год)** — TestFlight и App Store.
+
+Пересобрать IPA: `xcodebuild ... -sdk iphoneos -configuration Release CODE_SIGNING_ALLOWED=NO build`,
+затем упаковать `TimerIOS.app` в `Payload/` → `Timer-iOS-1.0-unsigned.ipa`.
+
+## Поддержать проект
+
+Приложение бесплатное и открытое. Поддержать разработку можно донатом на Boosty:
+**[boosty.to/BreakTimer](https://boosty.to/breaktimer)**. Ссылка на Boosty — только
+в README и описании, внутри приложения её нет.
+
 ## Проверено на симуляторе (19.12.2026)
 
 Xcode 27.3, iOS Simulator 27.3 (iPhone 17):
@@ -66,6 +87,7 @@ ios/
     Assets.xcassets/         иконка и акцентный цвет
     bell.wav                 звук колокола (из macOS-версии)
   TimerIOSUITests/           UI-тесты (XCUITest)
+  dist/Timer-iOS-1.0-unsigned.ipa  неподписанная сборка (iOS 17+, arm64)
 ```
 
 ## Что следующим шагом
